@@ -1,4 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <resources>
-  <color name="splashscreen_background">#FFFFFF</color>
+  <color name="splashscreen_background">#CC0000</color>
+  <color name="iconBackground">#CC0000</color>
+  <color name="colorPrimary">#CC0000</color>
+  <color name="colorPrimaryDark">#CC0000</color>
 </resources>

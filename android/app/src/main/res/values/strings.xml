@@ -1,3 +1,14 @@
 <resources>
-    <string name="app_name">egymarket35</string>
+  <string name="app_name">EgyMarket</string>
+  <string name="expo_splash_screen_resize_mode" translatable="false">contain</string>
+  <string name="expo_splash_screen_status_bar_translucent" translatable="false">false</string>
+  <string name="expo_system_ui_user_interface_style" translatable="false">automatic</string>
+
+
+<string name="facebook_app_id">2064423157631634</string>
+<string name="fb_login_protocol_scheme">fb206442315763163</string>
+<string name="facebook_client_token">b7650ce3f4f18d3c9004240375f94c26</string>
+
+
+
 </resources>

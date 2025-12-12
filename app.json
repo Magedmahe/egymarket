@@ -1,7 +1,84 @@
-{
-  "expo": {
-    "name": "egymarket35",
-    "slug": "egymarket35",
-    "version": "1.0.0"
+{ "expo": { "name": "EgyMarket", "slug": "Swap", "version": "1.0.7", "orientation": "portrait", "icon": "./assets/splash.png", "userInterfaceStyle": "light", "jsEngine": "jsc",
+
+"scheme": "swap",
+
+"splash": {
+  "image": "./assets/splash.png",
+  "resizeMode": "contain",
+  "backgroundColor": "red"
+},
+
+"assetBundlePatterns": ["**/*"],
+
+"ios": {
+  "supportsTablet": true,
+  "bundleIdentifier": "com.magod.Swap2",
+  "infoPlist": {
+    "NSUserTrackingUsageDescription": "This identifier will be used to deliver personalized ads to you.",
+    "SKAdNetworkItems": [
+      { "SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork" },
+      { "SKAdNetworkIdentifier": "n38lu8286q.skadnetwork" }
+    ],
+    "CFBundleURLTypes": [
+      {
+        "CFBundleURLSchemes": ["swap"]
+      }
+    ]
+  },
+  "entitlements": {
+    "com.apple.developer.associated-domains": [
+      "applinks:egymarket.page.link",
+      "applinks:egymarket.app"
+    ]
+  }
+},
+
+"android": {
+  "adaptiveIcon": {
+    "foregroundImage": "./assets/splash.png",
+    "backgroundColor": "red"
+  },
+  "package": "com.magod.Swap2",
+  "versionCode": 20,
+  "compileSdkVersion": 35,
+  "targetSdkVersion": 35,
+  "minSdkVersion": 21,
+  "permissions": [
+    "android.permission.INTERNET",
+    "VIBRATE",
+    "WAKE_LOCK"
+  ],
+  "googleServicesFile": "./google-services.json",
+  "intentFilters": [
+    {
+      "action": "VIEW",
+      "category": ["DEFAULT", "BROWSABLE"],
+      "data": [
+        { "scheme": "swap", "host": "*" },
+        { "scheme": "egymarket", "host": "*" },
+        { "scheme": "https", "host": "egymarket.page.link", "pathPrefix": "/" },
+        { "scheme": "https", "host": "egymarket.app", "pathPrefix": "/" }
+      ]
+    }
+  ]
+},
+
+"web": {
+  "favicon": "./assets/favicon.png"
+},
+
+"androidStatusBar": {
+  "barStyle": "light-content",
+  "backgroundColor": "red"
+},
+
+"extra": {
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-8603497939485781~4715286699"
+  },
+  "eas": {
+    "projectId": "2fa4a451-b5e0-4af6-9f10-537a3bdd6cea"
   }
 }
+
+} }

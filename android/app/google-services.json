@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "390175147646",
+    "project_id": "marketplace-2b66a",
+    "storage_bucket": "marketplace-2b66a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390175147646:android:4378b192905811ccaefa2f",
+        "android_client_info": {
+          "package_name": "com.magod.Swap2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "390175147646-sdcomuom94hd61n2nnrkstb7digtddh1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.magod.Swap2",
+            "certificate_hash": "0eac057ccc5a272e6719b042862b16760af15367"
+          }
+        },
+        {
+          "client_id": "390175147646-sh6olkjriqlu1mnl8ibuae3n5stko7hl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUb6WlUvQcDsPItitFjhTNN96QXDBfhyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "390175147646-sh6olkjriqlu1mnl8ibuae3n5stko7hl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

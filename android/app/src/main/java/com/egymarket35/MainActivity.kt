@@ -1,4 +1,4 @@
-package com.egymarket35
+package com.magod.Swap2
 
 import android.os.Build
 import android.os.Bundle

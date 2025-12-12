@@ -1,5 +1,18 @@
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
 
+// ---- إضافة هذا البلوك في أعلى android/build.gradle ----
+// ---- إضافة هذا البلوك في أعلى android/build.gradle ----
+ext {
+    // نسخ القيم التي يقرأها android/app/build.gradle
+    buildToolsVersion = "35.0.0"
+    minSdkVersion = 21
+    compileSdkVersion = 35
+    targetSdkVersion = 35
+ 
+}
+
+
+
 buildscript {
   repositories {
     google()
